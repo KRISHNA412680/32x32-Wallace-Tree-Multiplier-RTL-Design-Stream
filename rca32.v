@@ -1,0 +1,42 @@
+module rca32(a,b,c,sum,cout);
+input [31:0] a,b;
+input c;
+output [31:0] sum;
+wire [31:0] carry;
+output cout;
+  
+faa fa1(a[0], b[0], c, sum[0], carry[0]);
+faa fa2(a[1], b[1], carry[0], sum[1], carry[1]);
+faa fa3(a[2], b[2], carry[1], sum[2], carry[2]);
+faa fa4(a[3], b[3], carry[2], sum[3], carry[3]);
+faa fa5(a[4], b[4], carry[3], sum[4], carry[4]);
+faa fa6(a[5], b[5], carry[4], sum[5], carry[5]);
+faa fa7(a[6], b[6], carry[5], sum[6], carry[6]);
+faa fa8(a[7], b[7], carry[6], sum[7], carry[7]);
+faa fa9(a[8], b[8], carry[7], sum[8], carry[8]);
+faa fa10(a[9], b[9], carry[8], sum[9], carry[9]);
+faa fa11(a[10], b[10], carry[9], sum[10], carry[10]);
+faa fa12(a[11], b[11], carry[10], sum[11], carry[11]);
+faa fa13(a[12], b[12], carry[11], sum[12], carry[12]);
+faa fa14(a[13], b[13], carry[12], sum[13], carry[13]);
+faa fa15(a[14], b[14], carry[13], sum[14], carry[14]);
+faa fa16(a[15], b[15], carry[14], sum[15], carry[15]);
+faa fa17(a[16], b[16], carry[15], sum[16], carry[16]);
+faa fa18(a[17], b[17], carry[16], sum[17], carry[17]);
+faa fa19(a[18], b[18], carry[17], sum[18], carry[18]);
+faa fa20(a[19], b[19], carry[18], sum[19], carry[19]);
+faa fa21(a[20], b[20], carry[19], sum[20], carry[20]);
+faa fa22(a[21], b[21], carry[20], sum[21], carry[21]);
+faa fa23(a[22], b[22], carry[21], sum[22], carry[22]);
+faa fa24(a[23], b[23], carry[22], sum[23], carry[23]);
+faa fa25(a[24], b[24], carry[23], sum[24], carry[24]);
+faa fa26(a[25], b[25], carry[24], sum[25], carry[25]);
+faa fa27(a[26], b[26], carry[25], sum[26], carry[26]);
+faa fa28(a[27], b[27], carry[26], sum[27], carry[27]);
+faa fa29(a[28], b[28], carry[27], sum[28], carry[28]);
+faa fa30(a[29], b[29], carry[28], sum[29], carry[29]);
+faa fa31(a[30], b[30], carry[29], sum[30], carry[30]);
+faa fa32(a[31], b[31], carry[30], sum[31], carry[31]);
+  
+assign cout = carry[31];
+endmodule

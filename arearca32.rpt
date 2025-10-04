@@ -1,0 +1,44 @@
+ 
+****************************************
+Report : area
+Design : rca32
+Version: V-2023.12
+Date   : Fri Jun  6 15:06:37 2025
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    saed32rvt_tt0p78vn40c (File: /home/ece/Downloads/VRSEC_SI_2025/ref/lib/stdcell_rvt/saed32rvt_tt0p78vn40c.db)
+
+Number of ports:                           98
+Number of nets:                           129
+Number of cells:                           32
+Number of combinational cells:             32
+Number of sequential cells:                 0
+Number of macros/black boxes:               0
+Number of buf/inv:                          0
+Number of references:                       1
+
+Combinational area:                154.519547
+Buf/Inv area:                        0.000000
+Noncombinational area:               0.000000
+Macro/Black Box area:                0.000000
+Net Interconnect area:              10.674796
+
+Total cell area:                   154.519547
+Total area:                        165.194343
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  --------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-    Noncombi-  Black-
+                                  Total      Total    national  national   boxes   Design
+--------------------------------  ---------  -------  --------  ---------  ------  ---------
+rca32                              154.5195    100.0  154.5195     0.0000  0.0000  rca32
+--------------------------------  ---------  -------  --------  ---------  ------  ---------
+Total                                                 154.5195     0.0000  0.0000
+
+1

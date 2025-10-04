@@ -1,0 +1,21 @@
+module rca16(a,b,c,sum,carry);
+input [15:0]a,b;
+input c;
+output [15:0]carry,sum;
+faa fa1(a[0],b[0],c,sum[0],carry[0]);
+faa fa2(a[1],b[1],carry[0],sum[1],carry[1]);
+faa fa3(a[2],b[2],carry[1],sum[2],carry[2]);
+faa fa4(a[3],b[3],carry[2],sum[3],carry[3]);
+faa fa5(a[4],b[4],carry[3],sum[4],carry[4]);
+faa fa6(a[5],b[5],carry[4],sum[5],carry[5]);
+faa fa7(a[6],b[6],carry[5],sum[6],carry[6]);
+faa fa8(a[7],b[7],carry[6],sum[7],carry[7]);
+faa fa9(a[8],b[8],carry[7],sum[8],carry[8]);
+faa fa10(a[9],b[9],carry[8],sum[9],carry[9]);
+faa fa11(a[10],b[10],carry[9],sum[10],carry[10]);
+faa fa12(a[11],b[11],carry[10],sum[11],carry[11]);
+faa fa13(a[12],b[12],carry[11],sum[12],carry[12]);
+faa fa14(a[13],b[13],carry[12],sum[13],carry[13]);
+faa fa15(a[14],b[14],carry[13],sum[14],carry[14]);
+faa fa16(a[15],b[15],carry[14],sum[15],carry[15]);
+endmodule
